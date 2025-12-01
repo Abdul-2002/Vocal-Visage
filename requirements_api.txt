@@ -1,0 +1,6 @@
+# FastAPI requirements for Ditto Talking Head API
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+python-form-data>=0.0.3
+aiofiles>=23.0.0
